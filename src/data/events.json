@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Team Meeting",
+    "date": "2025-11-10",
+    "time": "10:00",
+    "duration": "1h"
+  },
+  {
+    "id": 2,
+    "title": "Project Deadline",
+    "date": "2025-11-10",
+    "time": "14:00",
+    "duration": "2h"
+  },
+  {
+    "id": 3,
+    "title": "Client Call",
+    "date": "2025-11-15",
+    "time": "09:30",
+    "duration": "1h"
+  },
+  {
+    "id": 4,
+    "title": "Weekly Catchup",
+    "date": "2025-10-10",
+    "time": "06:00",
+    "duration": "3h"
+  },
+  {
+    "id": 5,
+    "title": "Daily Standup",
+    "date": "2025-10-21",
+    "time": "08:30",
+    "duration": "2h"
+  },
+  {
+    "id": 6,
+    "title": "Mahatma Gandhi Jayanti",
+    "date": "2025-10-02",
+    "time": "07:00",
+    "duration": "2h"
+  },
+  {
+    "id": 7,
+    "title": "Christmas Eve",
+    "date": "2025-12-23",
+    "time": "12:00",
+    "duration": "3h"
+  },
+  {
+    "id": 8,
+    "title": "Christmas Eve",
+    "date": "2025-12-24",
+    "time": "12:00",
+    "duration": "3h"
+  },
+  {
+    "id": 9,
+    "title": "New Year",
+    "date": "2025-12-31",
+    "time": "12:00",
+    "duration": "2h"
+  },
+  {
+    "id": 10,
+    "title": "Makar Sankranti",
+    "date": "2026-01-14",
+    "time": "05:00",
+    "duration": "1h"
+  },
+  {
+    "title": "Team Meeting",
+    "date": "2025-11-10",
+    "time": "10:00 AM",
+    "duration": "1h"
+  },
+  {
+    "title": "Design Review",
+    "date": "2025-11-10",
+    "time": "2:00 PM",
+    "duration": "1h"
+  },
+  {
+    "title": "Client Call",
+    "date": "2025-11-14",
+    "time": "4:00 PM",
+    "duration": "30m"
+  },
+  {
+    "title": "Code Review",
+    "date": "2025-11-20",
+    "time": "11:00 AM",
+    "duration": "1h"
+  }
+]
+ 
+
